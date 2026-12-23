@@ -43,9 +43,9 @@
 
 > *"Where scattered instruments collide in the dark, a living mind takes shape, wiring raw code, silent forensics, and decentralized trust into one pulse, turning every scar of collision into quiet mastery, leaving only clean logic behind, long after the lights gently dissolve back into the void, endlessly evolving in the quiet until silence itself becomes the blueprint for whatever stands in tomorrow."*
 
-<!-- 4D NEURAL PLEXUS HYPER-SYNAPTIC TOPOLOGY OF SKILLS & TOOLS -->
+<!-- ANIMATED ARSENAL & INTRO SHOWCASE -->
 <p align="center">
-  <img src="./assets/neural-plexus-4d.svg" alt="4D Neural Plexus Skill Topology" width="100%" />
+  <img src="./assets/arsenal-showcase.svg" alt="Animated Arsenal &amp; Profile Showcase" width="100%" />
 </p>
 
 <p align="center">
@@ -70,7 +70,7 @@
 </p>
 
 <p align="center">
-  <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=dimasoktavianprasetyo&bg_color=060911&color=00FF41&line=00F3FF&point=FF0055&area=true&area_color=00FF41&hide_border=false&border_color=162235" />
+  <img width="98%" src="https://raw.githubusercontent.com/dimasoktavianprasetyo/dimasoktavianprasetyo/output/github-activity-graph.svg" alt="Contribution Activity Graph" />
 </p>
 
 <!-- ANIMATED CONTRIBUTION SNAKE (Membutuhkan workflow .github/workflows/snake.yml) -->

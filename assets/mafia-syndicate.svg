@@ -17,10 +17,13 @@
       <stop offset="100%" stop-color="#ff0044" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="smokeGrad" x1="0%" y1="100%" x2="0%" y2="0%">
-      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.72"/>
-      <stop offset="55%" stop-color="#b8d8f0" stop-opacity="0.34"/>
+      <stop offset="0%" stop-color="#f2f7fc" stop-opacity="0.62"/>
+      <stop offset="45%" stop-color="#c4ddf2" stop-opacity="0.32"/>
       <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
     </linearGradient>
+    <filter id="smokeBlur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="1.9"/>
+    </filter>
     <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#b8860b"/>
       <stop offset="50%" stop-color="#ffd700"/>
@@ -59,30 +62,26 @@
         45%      { transform: scale(1.55); opacity: 1; }
         60%      { transform: scale(1.2); opacity: 0.9; }
       }
-      .s1 { animation: smokeDrift1 4.0s ease-out infinite; }
-      .s2 { animation: smokeDrift2 4.8s ease-out infinite -1.4s; }
-      .s3 { animation: smokeDrift1 5.6s ease-out infinite -2.8s; }
-      .sring {
-        transform-box: fill-box;
-        transform-origin: center;
-        animation: ringFloat 4.6s ease-out infinite -0.7s;
-      }
+      .s1 { animation: smokeDrift1 4.4s ease-out infinite; }
+      .s2 { animation: smokeDrift2 5.2s ease-out infinite -1.6s; }
+      .s3 { animation: smokeDrift3 6.0s ease-out infinite -3.2s; }
       @keyframes smokeDrift1 {
-        0%   { transform: translate(0px, 0px) scale(0.6); opacity: 0; }
-        18%  { opacity: 0.75; }
-        65%  { opacity: 0.38; }
-        100% { transform: translate(18px, -62px) scale(1.25); opacity: 0; }
+        0%   { transform: translate(0px, 0px) scale(0.75); opacity: 0; }
+        18%  { opacity: 0.65; }
+        65%  { opacity: 0.28; }
+        100% { transform: translate(8px, -68px) scale(1.18); opacity: 0; }
       }
       @keyframes smokeDrift2 {
-        0%   { transform: translate(0px, 0px) scale(0.65); opacity: 0; }
-        22%  { opacity: 0.65; }
-        70%  { opacity: 0.32; }
-        100% { transform: translate(-10px, -68px) scale(1.32); opacity: 0; }
+        0%   { transform: translate(0px, 0px) scale(0.75); opacity: 0; }
+        22%  { opacity: 0.55; }
+        70%  { opacity: 0.22; }
+        100% { transform: translate(-6px, -74px) scale(1.22); opacity: 0; }
       }
-      @keyframes ringFloat {
-        0%   { transform: translate(0px, 0px) scale(0.35); opacity: 0; }
-        20%  { opacity: 0.65; }
-        100% { transform: translate(12px, -96px) scale(1.9); opacity: 0; }
+      @keyframes smokeDrift3 {
+        0%   { transform: translate(0px, 0px) scale(0.8); opacity: 0; }
+        20%  { opacity: 0.48; }
+        68%  { opacity: 0.20; }
+        100% { transform: translate(4px, -64px) scale(1.15); opacity: 0; }
       }
       .cn-cyan { animation: cnCyan 2.8s infinite steps(2, end); }
       .cn-mag  { animation: cnMag  2.8s infinite steps(2, end); }
@@ -138,14 +137,15 @@
     <circle cx="92" cy="129" r="7.5" fill="url(#emberGlow)" class="ember-core"/>
     <circle cx="92" cy="129" r="1.9" fill="#fff6c2" class="ember-core"/>
 
-    <!-- Animated Rising Smoke Wisps -->
-    <path d="M92,126 C84,110 98,96 90,78 C82,62 102,46 96,28"
-          fill="none" stroke="url(#smokeGrad)" stroke-width="3.2" stroke-linecap="round" class="s1"/>
-    <path d="M90,125 C79,109 94,91 84,73 C74,55 95,40 91,22"
-          fill="none" stroke="url(#smokeGrad)" stroke-width="3.8" stroke-linecap="round" class="s2"/>
-    <path d="M93,127 C99,112 106,99 100,81 C94,65 109,50 105,32"
-          fill="none" stroke="url(#smokeGrad)" stroke-width="2.2" stroke-linecap="round" class="s3"/>
-    <ellipse cx="89" cy="113" rx="5.5" ry="2.3" fill="none" stroke="#e4eef8" stroke-width="1.2" class="sring"/>
+    <!-- Animated Rising Smoke Wisps (Soft Blurred Noir Mist) -->
+    <g filter="url(#smokeBlur)">
+      <path d="M92,126 C87,111 96,96 90,78 C85,62 96,46 92,30"
+            fill="none" stroke="url(#smokeGrad)" stroke-width="2.6" stroke-linecap="round" class="s1"/>
+      <path d="M91,126 C84,110 93,93 87,74 C82,57 92,42 89,25"
+            fill="none" stroke="url(#smokeGrad)" stroke-width="2.2" stroke-linecap="round" class="s2"/>
+      <path d="M93,126 C97,112 91,97 95,80 C99,64 91,48 94,32"
+            fill="none" stroke="url(#smokeGrad)" stroke-width="1.7" stroke-linecap="round" class="s3"/>
+    </g>
 
     <!-- RIGHT: BLACK DOSSIER PANEL -->
     <rect x="330" y="22" width="546" height="216" rx="8" fill="#090b12" fill-opacity="0.92" stroke="#d4af37" stroke-opacity="0.38" stroke-width="1.2"/>

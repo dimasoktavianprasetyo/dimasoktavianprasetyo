@@ -65,7 +65,7 @@
 ### `// SYSTEM TELEMETRY & ACTIVITY`
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=dimasoktavianprasetyo&show_icons=true&bg_color=060911&title_color=00FF41&icon_color=00F3FF&text_color=9FB6C8&border_color=162235&hide_border=false" />
+  <img width="49%" src="https://github-readme-stats-fast.vercel.app/api?username=dimasoktavianprasetyo&show_icons=true&card_width=495&bg_color=060911&title_color=00FF41&icon_color=00F3FF&text_color=9FB6C8&border_color=162235&hide_border=false" />
   <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=dimasoktavianprasetyo&background=060911&border=162235&stroke=00FF41&ring=00FF41&fire=FF0055&currStreakNum=00F3FF&sideNums=E6FFF2&currStreakLabel=00FF41&sideLabels=9FB6C8&dates=8FA8BE" />
 </p>
 

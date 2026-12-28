@@ -46,15 +46,15 @@
 
 > *Selected flagship systems engineered across enterprise, political command centers, and quantitative finance. Source repositories are restricted under NDA or kept private due to institutional and proprietary confidentiality.*
 
-<table width="100%">
+<table>
   <thead>
     <tr>
-      <th align="center">#</th>
-      <th align="left">System</th>
-      <th align="left">Initiated For / Owner</th>
-      <th align="left">Domain &amp; Status</th>
-      <th align="left">Description</th>
-      <th align="left">Core Stack</th>
+      <th align="center" width="40">#</th>
+      <th align="left" width="220">System</th>
+      <th align="left" width="270">Initiated For / Owner</th>
+      <th align="left" width="220">Domain &amp; Status</th>
+      <th align="left" width="380">Description</th>
+      <th align="left" width="300">Core Stack</th>
     </tr>
   </thead>
   <tbody>

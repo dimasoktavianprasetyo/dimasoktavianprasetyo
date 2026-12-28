@@ -34,10 +34,10 @@
 <img src="https://skillicons.dev/icons?i=docker,kubernetes,nginx,aws,gcp,cloudflare,firebase,terraform,prometheus,ansible&theme=dark" alt="Infrastructure and Cloud" /><br /><br />
 
 <code>07 // FRAMEWORKS & RUNTIME</code><br /><br />
-<img src="https://skillicons.dev/icons?i=laravel,spring,react,nextjs,nodejs,prisma,fastapi,nestjs,tailwind,graphql,flutter&theme=dark" alt="Frameworks and Runtime" /><br /><br />
+<img src="https://skillicons.dev/icons?i=laravel,spring,react,nextjs,nodejs,prisma,fastapi,nestjs,tailwind,graphql,flutter,dotnet&theme=dark" alt="Frameworks and Runtime" /><br /><br />
 
 <code>08 // LANGUAGES [CORE FOUNDATION]</code><br /><br />
-<img src="https://skillicons.dev/icons?i=go,java,php,ts,js,py,dart,rust,solidity,c,cpp,cs&theme=dark" alt="Languages" />
+<img src="https://skillicons.dev/icons?i=go,java,php,ts,js,py,dart,rust,solidity,c,cpp,cs,swift&theme=dark" alt="Languages" />
 
 </div>
 

@@ -18,23 +18,26 @@
 <code>01 // OBSERVABILITY</code><br /><br />
 <img src="https://skillicons.dev/icons?i=grafana&theme=dark" alt="Observability" /><br /><br />
 
-<code>02 // SECURITY & FORENSICS</code><br /><br />
-<img src="https://skillicons.dev/icons?i=linux,kali&theme=dark" alt="Security and Forensics" /><br /><br />
+<code>02 // CI/CD & AUTOMATION</code><br /><br />
+<img src="https://skillicons.dev/icons?i=gitlab,jenkins&theme=dark" alt="CI/CD and Automation" /><br /><br />
 
-<code>03 // QUANT & DATA</code><br /><br />
+<code>03 // SECURITY & FORENSICS</code><br /><br />
+<img src="https://skillicons.dev/icons?i=linux,kali,cloudflare,bash&theme=dark" alt="Security and Forensics" /><br /><br />
+
+<code>04 // QUANT & DATA</code><br /><br />
 <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,anaconda,r,matlab&theme=dark" alt="Quant and Data" /><br /><br />
 
-<code>04 // DATA & MESSAGING</code><br /><br />
+<code>05 // DATA & MESSAGING</code><br /><br />
 <img src="https://skillicons.dev/icons?i=postgres,redis,mongodb,mysql,kafka,rabbitmq,elasticsearch,prisma&theme=dark" alt="Data and Messaging" /><br /><br />
 
-<code>05 // INFRASTRUCTURE & CLOUD</code><br /><br />
-<img src="https://skillicons.dev/icons?i=docker,kubernetes,nginx,aws,gcp,cloudflare,firebase,terraform,git&theme=dark" alt="Infrastructure and Cloud" /><br /><br />
+<code>06 // INFRASTRUCTURE & CLOUD</code><br /><br />
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,nginx,aws,gcp,firebase,terraform,prometheus,git&theme=dark" alt="Infrastructure and Cloud" /><br /><br />
 
-<code>06 // FRAMEWORKS & RUNTIME</code><br /><br />
+<code>07 // FRAMEWORKS & RUNTIME</code><br /><br />
 <img src="https://skillicons.dev/icons?i=laravel,spring,react,nextjs,nodejs,express,fastapi,nestjs,tailwind,graphql,gradle&theme=dark" alt="Frameworks and Runtime" /><br /><br />
 
-<code>07 // LANGUAGES [CORE FOUNDATION]</code><br /><br />
-<img src="https://skillicons.dev/icons?i=go,java,php,ts,js,py,rust,solidity,bash,c,cpp,dart,kotlin&theme=dark" alt="Languages" />
+<code>08 // LANGUAGES [CORE FOUNDATION]</code><br /><br />
+<img src="https://skillicons.dev/icons?i=go,java,php,ts,js,py,rust,solidity,c,cpp,dart,kotlin&theme=dark" alt="Languages" />
 
 </div>
 

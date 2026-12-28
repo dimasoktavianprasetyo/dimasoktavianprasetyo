@@ -15,25 +15,25 @@
 [ TECH STACK // MATRIX PYRAMID ]
 ```
 
-<sub><code>▲ 01 // OBSERVABILITY</code></sub><br />
+<code>01 // OBSERVABILITY</code><br /><br />
 <img src="https://skillicons.dev/icons?i=grafana&theme=dark" alt="Observability" /><br /><br />
 
-<sub><code>02 // SECURITY & FORENSICS</code></sub><br />
+<code>02 // SECURITY & FORENSICS</code><br /><br />
 <img src="https://skillicons.dev/icons?i=linux,kali&theme=dark" alt="Security and Forensics" /><br /><br />
 
-<sub><code>03 // QUANT & DATA</code></sub><br />
+<code>03 // QUANT & DATA</code><br /><br />
 <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,anaconda,r,matlab&theme=dark" alt="Quant and Data" /><br /><br />
 
-<sub><code>04 // DATA & MESSAGING</code></sub><br />
+<code>04 // DATA & MESSAGING</code><br /><br />
 <img src="https://skillicons.dev/icons?i=postgres,redis,mongodb,mysql,kafka,rabbitmq,elasticsearch,prisma&theme=dark" alt="Data and Messaging" /><br /><br />
 
-<sub><code>05 // INFRASTRUCTURE & CLOUD</code></sub><br />
+<code>05 // INFRASTRUCTURE & CLOUD</code><br /><br />
 <img src="https://skillicons.dev/icons?i=docker,kubernetes,nginx,aws,gcp,cloudflare,firebase,terraform,git&theme=dark" alt="Infrastructure and Cloud" /><br /><br />
 
-<sub><code>06 // FRAMEWORKS & RUNTIME</code></sub><br />
+<code>06 // FRAMEWORKS & RUNTIME</code><br /><br />
 <img src="https://skillicons.dev/icons?i=laravel,spring,react,nextjs,nodejs,express,fastapi,nestjs,tailwind,graphql,gradle&theme=dark" alt="Frameworks and Runtime" /><br /><br />
 
-<sub><code>07 // LANGUAGES [CORE FOUNDATION]</code></sub><br />
+<code>07 // LANGUAGES [CORE FOUNDATION]</code><br /><br />
 <img src="https://skillicons.dev/icons?i=go,java,php,ts,js,py,rust,solidity,bash,c,cpp,dart,kotlin&theme=dark" alt="Languages" />
 
 </div>

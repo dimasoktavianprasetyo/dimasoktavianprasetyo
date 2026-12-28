@@ -9,43 +9,11 @@
   <img src="./assets/arsenal-showcase.svg" alt="Animated Arsenal &amp; Profile Showcase" width="100%" />
 </p>
 
-<div align="right">
+<div align="center">
 
-```text
-[ TECH STACK // MATRIX PYRAMID ]
-```
-
-<code>01 // OBSERVABILITY</code><br />
-<sub><i>"Listening to the faintest pulse of distributed systems before silence turns into outage."</i></sub><br /><br />
-<img src="https://skillicons.dev/icons?i=grafana&theme=dark" alt="Observability" /><br /><br />
-
-<code>02 // CI/CD & AUTOMATION</code><br />
-<sub><i>"Forging zero-friction pipelines where every commit marches autonomously into production."</i></sub><br /><br />
-<img src="https://skillicons.dev/icons?i=gitlab,jenkins,githubactions,git&theme=dark" alt="CI/CD and Automation" />&nbsp;&nbsp;<img src="./assets/circleci.png" height="48" alt="CircleCI" />&nbsp;&nbsp;<img src="./assets/argocd.png" height="48" alt="Argo CD" />&nbsp;&nbsp;<img src="./assets/tekton.png" height="48" alt="Tekton" /><br /><br />
-
-<code>03 // SECURITY & FORENSICS</code><br />
-<sub><i>"Tracing ghosts across memory dumps, packet streams, and hardened kernels until every trace surrenders."</i></sub><br /><br />
-<img src="https://skillicons.dev/icons?i=linux,kali,ubuntu,arch&theme=dark" alt="Linux, Kali, Ubuntu, Arch" />&nbsp;&nbsp;<img src="./assets/wireshark.png" height="48" alt="Wireshark" />&nbsp;&nbsp;<img src="./assets/autopsy.png" height="48" alt="Autopsy" />&nbsp;&nbsp;<img src="./assets/volatility.png" height="48" alt="Volatility" />&nbsp;&nbsp;<img src="./assets/ghidra.png" height="48" alt="Ghidra" /><br /><br />
-
-<code>04 // QUANT & DATA</code><br />
-<sub><i>"Distilling noise into alpha—where mathematical rigor meets algorithmic market precision."</i></sub><br /><br />
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,anaconda,r,matlab,scala,fortran,opencv&theme=dark" alt="Quant and Data" /><br /><br />
-
-<code>05 // DATA & MESSAGING</code><br />
-<sub><i>"Architecting persistent truth and high-throughput event streams that never blink under pressure."</i></sub><br /><br />
-<img src="https://skillicons.dev/icons?i=postgres,redis,mongodb,mysql,kafka,rabbitmq,elasticsearch,cassandra&theme=dark" alt="Data and Messaging" />&nbsp;&nbsp;<img src="./assets/clickhouse.png" height="48" alt="ClickHouse" />&nbsp;&nbsp;<img src="./assets/oracle.png" height="48" alt="Oracle" /><br /><br />
-
-<code>06 // INFRASTRUCTURE & CLOUD</code><br />
-<sub><i>"Shaping bare metal and multi-cloud topologies into resilient, self-healing foundations."</i></sub><br /><br />
-<img src="https://skillicons.dev/icons?i=docker,kubernetes,nginx,aws,gcp,azure,cloudflare,firebase,terraform,prometheus,ansible&theme=dark" alt="Infrastructure and Cloud" /><br /><br />
-
-<code>07 // FRAMEWORKS & RUNTIME</code><br />
-<sub><i>"Turning complex domain logic into clean, battle-tested services built to scale."</i></sub><br /><br />
-<img src="https://skillicons.dev/icons?i=laravel,spring,react,nextjs,nodejs,prisma,fastapi,nestjs,tailwind,graphql,flutter,dotnet&theme=dark" alt="Frameworks and Runtime" /><br /><br />
-
-<code>08 // LANGUAGES [CORE FOUNDATION]</code><br />
-<sub><i>"Choosing the sharpest blade for every layer—from low-level memory to high-level concurrency."</i></sub><br /><br />
-<img src="https://skillicons.dev/icons?i=go,java,php,ts,js,py,dart,rust,solidity,c,cpp,cs,swift&theme=dark" alt="Languages" />
+<img src="https://skillicons.dev/icons?i=go,java,php,ts,py,rust,solidity,c,cpp,cs&theme=dark" alt="Core Languages" /><br /><br />
+<img src="https://skillicons.dev/icons?i=laravel,spring,react,nextjs,nodejs,fastapi,postgres,redis,kafka,elasticsearch&theme=dark" alt="Frameworks, Data and Messaging" /><br /><br />
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,gcp,azure,terraform,prometheus,grafana,linux,kali&theme=dark" alt="Cloud, Infra, Observability and Security" />
 
 </div>
 

@@ -37,7 +37,7 @@
 <img src="https://skillicons.dev/icons?i=laravel,spring,react,nextjs,nodejs,express,fastapi,nestjs,tailwind,graphql,gradle&theme=dark" alt="Frameworks and Runtime" /><br /><br />
 
 <code>08 // LANGUAGES [CORE FOUNDATION]</code><br /><br />
-<img src="https://skillicons.dev/icons?i=go,java,php,ts,js,py,rust,solidity,bash,c,cpp,dart,kotlin&theme=dark" alt="Languages" />
+<img src="https://skillicons.dev/icons?i=go,java,php,ts,js,py,rust,solidity,c,cpp,dart,kotlin&theme=dark" alt="Languages" />
 
 </div>
 

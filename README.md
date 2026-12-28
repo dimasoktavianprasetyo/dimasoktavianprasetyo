@@ -57,38 +57,38 @@
 <table width="100%">
   <thead>
     <tr>
-      <th align="center"><sub>#</sub></th>
-      <th align="left"><sub>System</sub></th>
-      <th align="left"><sub>Initiated For / Owner</sub></th>
-      <th align="left"><sub>Domain &amp; Status</sub></th>
-      <th align="left"><sub>Description</sub></th>
-      <th align="left"><sub>Core Stack</sub></th>
+      <th align="center">#</th>
+      <th align="left">System</th>
+      <th align="left">Initiated For / Owner</th>
+      <th align="left">Domain &amp; Status</th>
+      <th align="left">Description</th>
+      <th align="left">Core Stack</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td align="center"><sub><strong>1</strong></sub></td>
-      <td><sub><strong>Jovan Latuconsina (AJL Command Center)</strong><br /><code>Software Engineering</code> <code>System Architect</code></sub></td>
-      <td><sub>Dr. Agust Jovan Latuconsina, M.Si.(Han)</sub><hr /><sub><sub>Staf Khusus Menko Bidang Infrastruktur &amp; Pembangunan Kewilayahan RI</sub></sub></td>
-      <td><sub><a href="https://www.jovanlatuconsina.com">www.jovanlatuconsina.com</a><br /><code>NDA (Private)</code></sub></td>
-      <td><sub>Political &amp; electoral command center featuring GIS mapping, sentiment &amp; news scraping, automated WhatsApp broadcasting, and real-time constituent analytics.</sub></td>
-      <td><sub><code>Laravel (Octane/FrankenPHP)</code> <code>Node.js</code> <code>Redis</code> <code>Python</code> <code>WhatsApp HTTP API</code> <code>Prometheus</code> <code>Grafana</code> <code>Docker</code> <code>Caddy</code></sub></td>
+      <td align="center"><strong>1</strong></td>
+      <td><strong>Jovan Latuconsina (AJL Command Center)</strong><br /><code>Software Engineering</code> <code>System Architect</code></td>
+      <td>Dr. Agust Jovan Latuconsina, M.Si.(Han)<hr /><sub>Staf Khusus Menko Bidang Infrastruktur &amp; Pembangunan Kewilayahan RI</sub></td>
+      <td><a href="https://www.jovanlatuconsina.com">www.jovanlatuconsina.com</a><br /><sub><code>NDA (Private)</code></sub></td>
+      <td>Political &amp; electoral command center featuring GIS mapping, sentiment &amp; news scraping, automated WhatsApp broadcasting, and real-time constituent analytics.</td>
+      <td><code>Laravel (Octane/FrankenPHP)</code> <code>Node.js</code> <code>Redis</code> <code>Python</code> <code>WhatsApp HTTP API</code> <code>Prometheus</code> <code>Grafana</code> <code>Docker</code> <code>Caddy</code></td>
     </tr>
     <tr>
-      <td align="center"><sub><strong>2</strong></sub></td>
-      <td><sub><strong>DPD Partai Gerindra DIY</strong><br /><code>Software Engineering</code> <code>System Architect</code></sub></td>
-      <td><sub>H. Danang Wicaksana Sulistya, S.T.</sub><hr /><sub><sub>Anggota Komisi V DPR RI (Ketua Kelompok Fraksi Partai Gerindra) &amp; Anggota MPR RI</sub></sub></td>
-      <td><sub><a href="https://www.gerindradiy.com">www.gerindradiy.com</a><br /><code>NDA (Private)</code></sub></td>
-      <td><sub>Regional political &amp; constituent management platform with RBAC, mass-data verification, event &amp; region tracking, and integrated WhatsApp gateway.</sub></td>
-      <td><sub><code>Laravel</code> <code>React</code> <code>TypeScript</code> <code>Vite</code> <code>Tailwind</code> <code>Docker</code> <code>Nginx</code></sub></td>
+      <td align="center"><strong>2</strong></td>
+      <td><strong>DPD Partai Gerindra DIY</strong><br /><code>Software Engineering</code> <code>System Architect</code></td>
+      <td>H. Danang Wicaksana Sulistya, S.T.<hr /><sub>Anggota Komisi V DPR RI (Ketua Kelompok Fraksi Partai Gerindra) &amp; Anggota MPR RI</sub></td>
+      <td><a href="https://www.gerindradiy.com">www.gerindradiy.com</a><br /><sub><code>NDA (Private)</code></sub></td>
+      <td>Regional political &amp; constituent management platform with RBAC, mass-data verification, event &amp; region tracking, and integrated WhatsApp gateway.</td>
+      <td><code>Laravel</code> <code>React</code> <code>TypeScript</code> <code>Vite</code> <code>Tailwind</code> <code>Docker</code> <code>Nginx</code></td>
     </tr>
     <tr>
-      <td align="center"><sub><strong>3</strong></sub></td>
-      <td><sub><strong>FluxTrade Cryptonomous</strong><br /><code>Quant Trading</code> <code>Software Engineering</code></sub></td>
-      <td><sub>Proprietary / Internal R&amp;D</sub></td>
-      <td><sub><code>Private Project (Confidential)</code></sub></td>
-      <td><sub>Eagle-eye AI intelligence &amp; multi-service quantitative trading engine hunting real-time market opportunities across Binance, OKX, Bybit, and major exchanges—combining a Go execution backend, Python AI &amp; backtesting service, and Next.js dashboard.</sub></td>
-      <td><sub><code>Go</code> <code>Python</code> <code>Next.js</code> <code>TypeScript</code> <code>Caddy / Nginx</code></sub></td>
+      <td align="center"><strong>3</strong></td>
+      <td><strong>FluxTrade Cryptonomous</strong><br /><code>Quant Trading</code> <code>Software Engineering</code></td>
+      <td>Proprietary / Internal R&amp;D</td>
+      <td><code>Private Project (Confidential)</code></td>
+      <td>Eagle-eye AI intelligence &amp; multi-service quantitative trading engine hunting real-time market opportunities across Binance, OKX, Bybit, and major exchanges—combining a Go execution backend, Python AI &amp; backtesting service, and Next.js dashboard.</td>
+      <td><code>Go</code> <code>Python</code> <code>Next.js</code> <code>TypeScript</code> <code>Caddy / Nginx</code></td>
     </tr>
   </tbody>
 </table>

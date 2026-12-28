@@ -60,14 +60,14 @@
     <tr>
       <td align="center"><strong>1</strong></td>
       <td><strong>Jovan Latuconsina (AJL Command Center)</strong><br /><code>System Architect</code> <code>NDA (Private)</code><br /><sub><a href="https://www.jovanlatuconsina.com">↗ www.jovanlatuconsina.com</a></sub></td>
-      <td>Dr. Agust Jovan Latuconsina, M.Si.(Han)<br /><sub>____________________________</sub><br /><sub>Staf Khusus Menteri Koordinator Bidang Infrastruktur &amp; Pembangunan Kewilayahan RI</sub></td>
+      <td>Dr. Agust Jovan Latuconsina, M.Si.(Han)<br /><sub><strong>____________________________</strong></sub><br /><sub>Staf Khusus Menteri Koordinator Bidang Infrastruktur &amp; Pembangunan Kewilayahan RI</sub></td>
       <td>Political &amp; electoral command center featuring GIS mapping, sentiment &amp; news scraping, automated WhatsApp broadcasting, and real-time constituent analytics.</td>
       <td><code>Laravel (Octane/FrankenPHP)</code> <code>Node.js</code> <code>Redis</code> <code>Python</code> <code>WhatsApp HTTP API</code> <code>Prometheus</code> <code>Grafana</code> <code>Docker</code> <code>Caddy</code></td>
     </tr>
     <tr>
       <td align="center"><strong>2</strong></td>
       <td><strong>DPD Partai Gerindra DIY</strong><br /><code>System Architect</code> <code>NDA (Private)</code><br /><sub><a href="https://www.gerindradiy.com">↗ www.gerindradiy.com</a></sub></td>
-      <td>H. Danang Wicaksana Sulistya, S.T.<br /><sub>____________________________</sub><br /><sub>Anggota Komisi V DPR RI (Ketua Kelompok Fraksi Partai Gerindra) &amp; Anggota MPR RI</sub></td>
+      <td>H. Danang Wicaksana Sulistya, S.T.<br /><sub><strong>____________________________</strong></sub><br /><sub>Anggota Komisi V DPR RI (Ketua Kelompok Fraksi Partai Gerindra) &amp; Anggota MPR RI</sub></td>
       <td>Regional political &amp; constituent management platform with RBAC, mass-data verification, event &amp; region tracking, and integrated WhatsApp gateway.</td>
       <td><code>Laravel</code> <code>React</code> <code>TypeScript</code> <code>Vite</code> <code>Tailwind</code> <code>Docker</code> <code>Nginx</code></td>
     </tr>

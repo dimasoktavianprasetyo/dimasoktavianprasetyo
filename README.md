@@ -11,6 +11,11 @@
 
 <div align="center">
 
+```text
+[ TECH STACK // CORE ARSENAL ]
+```
+<sub><i>"Thirty instruments honed in production—each chosen for resilience, speed, and quiet precision."</i></sub><br /><br />
+
 <img src="https://skillicons.dev/icons?i=go,java,php,ts,py,rust,solidity,c,cpp,cs&theme=dark" alt="Core Languages" /><br /><br />
 <img src="https://skillicons.dev/icons?i=laravel,spring,react,nextjs,nodejs,fastapi,postgres,redis,kafka,elasticsearch&theme=dark" alt="Frameworks, Data and Messaging" /><br /><br />
 <img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,gcp,azure,terraform,prometheus,grafana,linux,kali&theme=dark" alt="Cloud, Infra, Observability and Security" />

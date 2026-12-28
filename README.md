@@ -1,86 +1,97 @@
 <h2 align="center">Hi there 👋 — <code>welcome to my code lab</code></h2>
 
-<!-- HERO ANIMATED BANNER -->
-<p align="center">
-  <img src="./assets/cyber-header.svg" alt="Cyber Header" width="100%" />
-</p>
+### `// CORE CAPABILITIES & ARSENAL STACK`
 
-<!-- ANIMATED MULTI-LINE TYPING TERMINAL -->
-<p align="center">
-  <img src="./assets/typing-terminal.svg" alt="Animated Typing Terminal" />
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=dimasoktavianprasetyo&label=INTRUSION+LOGS&color=00ff41&style=for-the-badge" alt="Visitors" />
-  <img src="https://img.shields.io/badge/CLEARANCE-LEVEL_99-ff0055?style=for-the-badge&logo=kalilinux&logoColor=white" alt="Clearance" />
-  <img src="https://img.shields.io/badge/UPTIME-99.98%25-00f3ff?style=for-the-badge&logo=linux&logoColor=black" alt="Uptime" />
-</p>
-
-<p align="center">
-  <img src="./assets/neon-divider.svg" width="100%" />
-</p>
-
-<!-- CUSTOM ANIMATED RADAR + EQUALIZER + LIVE LOG HUD -->
-<p align="center">
-  <img src="./assets/hacker-hud.svg" alt="Hacker HUD" width="100%" />
-</p>
-
-<!-- CUSTOM ANIMATED CYBER-MAFIA SMOKING SYNDICATE CARD -->
-<p align="center">
-  <img src="./assets/mafia-syndicate.svg" alt="Cyber Mafia Syndicate" width="100%" />
-</p>
-
-<!-- KALI LINUX ZSH NEOFETCH TERMINAL -->
-<p align="center">
-  <img src="./assets/neofetch-command.svg" alt="Kali Linux Neofetch Terminal" width="100%" />
-</p>
-
-<p align="center">
-  <img src="./assets/neon-divider.svg" width="100%" />
-</p>
-
-### `// ARSENAL & WEAPONRY`
-
-> *"Where scattered instruments collide in the dark, a living mind takes shape, wiring raw code, silent forensics, and decentralized trust into one pulse, turning every scar of collision into quiet mastery, leaving only clean logic behind, long after the lights gently dissolve back into the void, endlessly evolving in the quiet until silence itself becomes the blueprint for whatever stands in tomorrow."*
+> *"Where scattered instruments collide in the dark, a living mind takes shape, wiring raw code, resilient architectures, silent forensics, decentralized trust, and algorithmic market precision into one pulse, turning every scar of collision into quiet mastery, leaving only clean logic behind, long after the lights gently dissolve back into the void, endlessly evolving in the quiet until silence itself becomes the blueprint for whatever stands in tomorrow."*
 
 <!-- ANIMATED ARSENAL & INTRO SHOWCASE -->
 <p align="center">
   <img src="./assets/arsenal-showcase.svg" alt="Animated Arsenal &amp; Profile Showcase" width="100%" />
 </p>
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=go,java,rust,solidity,ts,js,py,bash,spring,react,nextjs,nodejs,fastapi,graphql,postgres,redis,docker,kubernetes,kafka,nginx,aws,linux,kali,git,flutter,dart,kotlin,c,cpp,nestjs,tailwind,gradle,gcp,cloudflare,firebase,terraform,mongodb,mysql,elasticsearch,grafana&perline=8&theme=dark" alt="Tech Stack" />
-</p>
+<div align="center">
+
+```text
+[ TECH STACK // MATRIX PYRAMID ]
+```
+
+<sub><code>▲ 01 // OBSERVABILITY</code></sub><br />
+<img src="https://skillicons.dev/icons?i=grafana&theme=dark" alt="Observability" /><br /><br />
+
+<sub><code>02 // SECURITY & FORENSICS</code></sub><br />
+<img src="https://skillicons.dev/icons?i=linux,kali&theme=dark" alt="Security and Forensics" /><br /><br />
+
+<sub><code>03 // QUANT & DATA</code></sub><br />
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,anaconda,r,matlab&theme=dark" alt="Quant and Data" /><br /><br />
+
+<sub><code>04 // DATA & MESSAGING</code></sub><br />
+<img src="https://skillicons.dev/icons?i=postgres,redis,mongodb,mysql,kafka,rabbitmq,elasticsearch,prisma&theme=dark" alt="Data and Messaging" /><br /><br />
+
+<sub><code>05 // INFRASTRUCTURE & CLOUD</code></sub><br />
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,nginx,aws,gcp,cloudflare,firebase,terraform,git&theme=dark" alt="Infrastructure and Cloud" /><br /><br />
+
+<sub><code>06 // FRAMEWORKS & RUNTIME</code></sub><br />
+<img src="https://skillicons.dev/icons?i=laravel,spring,react,nextjs,nodejs,express,fastapi,nestjs,tailwind,graphql,gradle&theme=dark" alt="Frameworks and Runtime" /><br /><br />
+
+<sub><code>07 // LANGUAGES [CORE FOUNDATION]</code></sub><br />
+<img src="https://skillicons.dev/icons?i=go,java,php,ts,js,py,rust,solidity,bash,c,cpp,dart,kotlin&theme=dark" alt="Languages" />
+
+</div>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/SYSTEM_ARCHITECT-Microservices_%7C_gRPC_%7C_Event_Driven-060911?style=for-the-badge&labelColor=007A1F" />
+  <img src="https://img.shields.io/badge/SOFTWARE_ENGINEER-Backend_%7C_Full--Stack_%7C_REST_%26_gRPC-060911?style=for-the-badge&labelColor=005F99" />
+  <img src="https://img.shields.io/badge/SYSTEM_ARCHITECT-Distributed_Systems_%7C_Microservices_%7C_Event_Driven-060911?style=for-the-badge&labelColor=007A1F" />
   <img src="https://img.shields.io/badge/FORENSICS_%26_CYBER-Wireshark_%7C_Volatility_%7C_DFIR_%7C_Pentest-060911?style=for-the-badge&labelColor=B8003D" />
   <img src="https://img.shields.io/badge/BLOCKCHAIN_DEV-Solidity_%7C_EVM_%7C_Web3_%7C_Smart_Contract_Audit-060911?style=for-the-badge&labelColor=006B80" />
+  <img src="https://img.shields.io/badge/QUANT_TRADING-Algorithmic_%7C_Backtesting_%7C_Low_Latency-060911?style=for-the-badge&labelColor=7A4900" />
 </p>
 
 <p align="center">
   <img src="./assets/neon-divider.svg" width="100%" />
 </p>
 
-### `// SYSTEM TELEMETRY & ACTIVITY`
+### `// DEPLOYED SYSTEMS & PORTFOLIO`
 
-<p align="center">
-  <img width="49%" src="https://github-readme-stats-fast.vercel.app/api?username=dimasoktavianprasetyo&show_icons=true&include_all_commits=true&count_private=true&card_width=495&bg_color=060911&title_color=00FF41&icon_color=00F3FF&text_color=9FB6C8&border_color=162235&hide_border=false" />
-  <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=dimasoktavianprasetyo&background=060911&border=162235&stroke=00FF41&ring=00FF41&fire=FF0055&currStreakNum=00F3FF&sideNums=E6FFF2&currStreakLabel=00FF41&sideLabels=9FB6C8&dates=8FA8BE" />
-</p>
+> *Selected flagship systems engineered across enterprise, political command centers, and quantitative finance. Source repositories are restricted under NDA or kept private due to institutional and proprietary confidentiality.*
 
-<p align="center">
-  <img width="98%" src="https://raw.githubusercontent.com/dimasoktavianprasetyo/dimasoktavianprasetyo/output/github-activity-graph.svg" alt="Contribution Activity Graph" />
-</p>
-
-<!-- ANIMATED CONTRIBUTION SNAKE (Membutuhkan workflow .github/workflows/snake.yml) -->
-### `// CONTRIBUTION PAYLOAD INGESTION`
-
-> *"Every commit is a long breath in a builder's lifelong chronicle, uniting personal R&D, resilient systems, and borderless engineering. Driven by a love for a craft one never finishes learning, each line of code is forged to keep growing, and to carry a small light for the world's technological civilization, across all time."*
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/dimasoktavianprasetyo/dimasoktavianprasetyo/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" width="100%" />
-</p>
+<table width="100%">
+  <thead>
+    <tr>
+      <th align="center"><sub>#</sub></th>
+      <th align="left"><sub>System</sub></th>
+      <th align="left"><sub>Initiated For / Owner</sub></th>
+      <th align="left"><sub>Domain &amp; Status</sub></th>
+      <th align="left"><sub>Description</sub></th>
+      <th align="left"><sub>Core Stack</sub></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center"><sub><strong>1</strong></sub></td>
+      <td><sub><strong>Jovan Latuconsina (AJL Command Center)</strong><br /><code>Software Engineering</code> <code>System Architect</code></sub></td>
+      <td><sub>Dr. Agust Jovan Latuconsina, M.Si.(Han)</sub><hr /><sub><sub>Staf Khusus Menko Bidang Infrastruktur &amp; Pembangunan Kewilayahan RI</sub></sub></td>
+      <td><sub><a href="https://www.jovanlatuconsina.com">www.jovanlatuconsina.com</a><br /><code>NDA (Private)</code></sub></td>
+      <td><sub>Political &amp; electoral command center featuring GIS mapping, sentiment &amp; news scraping, automated WhatsApp broadcasting, and real-time constituent analytics.</sub></td>
+      <td><sub><code>Laravel (Octane/FrankenPHP)</code> <code>Node.js</code> <code>Redis</code> <code>Python</code> <code>WhatsApp HTTP API</code> <code>Prometheus</code> <code>Grafana</code> <code>Docker</code> <code>Caddy</code></sub></td>
+    </tr>
+    <tr>
+      <td align="center"><sub><strong>2</strong></sub></td>
+      <td><sub><strong>DPD Partai Gerindra DIY</strong><br /><code>Software Engineering</code> <code>System Architect</code></sub></td>
+      <td><sub>H. Danang Wicaksana Sulistya, S.T.</sub><hr /><sub><sub>Anggota Komisi V DPR RI (Ketua Kelompok Fraksi Partai Gerindra) &amp; Anggota MPR RI</sub></sub></td>
+      <td><sub><a href="https://www.gerindradiy.com">www.gerindradiy.com</a><br /><code>NDA (Private)</code></sub></td>
+      <td><sub>Regional political &amp; constituent management platform with RBAC, mass-data verification, event &amp; region tracking, and integrated WhatsApp gateway.</sub></td>
+      <td><sub><code>Laravel</code> <code>React</code> <code>TypeScript</code> <code>Vite</code> <code>Tailwind</code> <code>Docker</code> <code>Nginx</code></sub></td>
+    </tr>
+    <tr>
+      <td align="center"><sub><strong>3</strong></sub></td>
+      <td><sub><strong>FluxTrade Cryptonomous</strong><br /><code>Quant Trading</code> <code>Software Engineering</code></sub></td>
+      <td><sub>Proprietary / Internal R&amp;D</sub></td>
+      <td><sub><code>Private Project (Confidential)</code></sub></td>
+      <td><sub>Eagle-eye AI intelligence &amp; multi-service quantitative trading engine hunting real-time market opportunities across Binance, OKX, Bybit, and major exchanges—combining a Go execution backend, Python AI &amp; backtesting service, and Next.js dashboard.</sub></td>
+      <td><sub><code>Go</code> <code>Python</code> <code>Next.js</code> <code>TypeScript</code> <code>Caddy / Nginx</code></sub></td>
+    </tr>
+  </tbody>
+</table>
 
 <p align="center">
   <img src="./assets/neon-divider.svg" width="100%" />

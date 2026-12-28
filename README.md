@@ -50,35 +50,31 @@
   <thead>
     <tr>
       <th align="center" width="40">#</th>
-      <th align="left" width="220">System</th>
-      <th align="left" width="270">Initiated For / Owner</th>
-      <th align="left" width="220">Domain &amp; Status</th>
-      <th align="left" width="380">Description</th>
-      <th align="left" width="300">Core Stack</th>
+      <th align="left" width="250">System</th>
+      <th align="left" width="280">Initiated For / Owner</th>
+      <th align="left" width="400">Description</th>
+      <th align="left" width="320">Core Stack</th>
     </tr>
   </thead>
   <tbody>
     <tr>
       <td align="center"><strong>1</strong></td>
-      <td><strong>Jovan Latuconsina (AJL Command Center)</strong><br /><code>Software Engineering</code> <code>System Architect</code></td>
-      <td>Dr. Agust Jovan Latuconsina, M.Si.(Han)<br /><sub>____________________________</sub><br /><sub>Staf Khusus Menko Bidang Infrastruktur &amp; Pembangunan Kewilayahan RI</sub></td>
-      <td><a href="https://www.jovanlatuconsina.com">www.jovanlatuconsina.com</a><br /><code>NDA (Private)</code></td>
+      <td><strong>Jovan Latuconsina (AJL Command Center)</strong><br /><code>System Architect</code> <code>NDA (Private)</code><br /><sub><a href="https://www.jovanlatuconsina.com">↗ www.jovanlatuconsina.com</a></sub></td>
+      <td>Dr. Agust Jovan Latuconsina, M.Si.(Han)<br /><sub>____________________________</sub><br /><sub>Staf Khusus Menteri Koordinator Bidang Infrastruktur &amp; Pembangunan Kewilayahan RI</sub></td>
       <td>Political &amp; electoral command center featuring GIS mapping, sentiment &amp; news scraping, automated WhatsApp broadcasting, and real-time constituent analytics.</td>
       <td><code>Laravel (Octane/FrankenPHP)</code> <code>Node.js</code> <code>Redis</code> <code>Python</code> <code>WhatsApp HTTP API</code> <code>Prometheus</code> <code>Grafana</code> <code>Docker</code> <code>Caddy</code></td>
     </tr>
     <tr>
       <td align="center"><strong>2</strong></td>
-      <td><strong>DPD Partai Gerindra DIY</strong><br /><code>Software Engineering</code> <code>System Architect</code></td>
+      <td><strong>DPD Partai Gerindra DIY</strong><br /><code>System Architect</code> <code>NDA (Private)</code><br /><sub><a href="https://www.gerindradiy.com">↗ www.gerindradiy.com</a></sub></td>
       <td>H. Danang Wicaksana Sulistya, S.T.<br /><sub>____________________________</sub><br /><sub>Anggota Komisi V DPR RI (Ketua Kelompok Fraksi Partai Gerindra) &amp; Anggota MPR RI</sub></td>
-      <td><a href="https://www.gerindradiy.com">www.gerindradiy.com</a><br /><code>NDA (Private)</code></td>
       <td>Regional political &amp; constituent management platform with RBAC, mass-data verification, event &amp; region tracking, and integrated WhatsApp gateway.</td>
       <td><code>Laravel</code> <code>React</code> <code>TypeScript</code> <code>Vite</code> <code>Tailwind</code> <code>Docker</code> <code>Nginx</code></td>
     </tr>
     <tr>
       <td align="center"><strong>3</strong></td>
-      <td><strong>FluxTrade Cryptonomous</strong><br /><code>Quant Trading</code> <code>Software Engineering</code></td>
+      <td><strong>FluxTrade Cryptonomous</strong><br /><code>Quant Trading</code> <code>Private Project (Confidential)</code></td>
       <td>Proprietary / Internal R&amp;D</td>
-      <td><code>Private Project (Confidential)</code></td>
       <td>Eagle-eye AI intelligence &amp; multi-service quantitative trading engine hunting real-time market opportunities across Binance, OKX, Bybit, and major exchanges—combining a Go execution backend, Python AI &amp; backtesting service, and Next.js dashboard.</td>
       <td><code>Go</code> <code>Python</code> <code>Next.js</code> <code>TypeScript</code> <code>Caddy / Nginx</code></td>
     </tr>

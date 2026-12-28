@@ -39,14 +39,6 @@
 </div>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/SOFTWARE_ENGINEER-Backend_%7C_Full--Stack_%7C_REST_%26_gRPC-060911?style=for-the-badge&labelColor=005F99" />
-  <img src="https://img.shields.io/badge/SYSTEM_ARCHITECT-Distributed_Systems_%7C_Microservices_%7C_Event_Driven-060911?style=for-the-badge&labelColor=007A1F" />
-  <img src="https://img.shields.io/badge/FORENSICS_%26_CYBER-Wireshark_%7C_Volatility_%7C_DFIR_%7C_Pentest-060911?style=for-the-badge&labelColor=B8003D" />
-  <img src="https://img.shields.io/badge/BLOCKCHAIN_DEV-Solidity_%7C_EVM_%7C_Web3_%7C_Smart_Contract_Audit-060911?style=for-the-badge&labelColor=006B80" />
-  <img src="https://img.shields.io/badge/QUANT_TRADING-Algorithmic_%7C_Backtesting_%7C_Low_Latency-060911?style=for-the-badge&labelColor=7A4900" />
-</p>
-
-<p align="center">
   <img src="./assets/neon-divider.svg" width="100%" />
 </p>
 
@@ -70,7 +62,7 @@
       <td align="center"><strong>1</strong></td>
       <td><strong>Jovan Latuconsina (AJL Command Center)</strong><br /><code>Software Engineering</code> <code>System Architect</code></td>
       <td>Dr. Agust Jovan Latuconsina, M.Si.(Han)<br /><sub>────────────────────</sub><br /><sub>Staf Khusus Menko Bidang Infrastruktur &amp; Pembangunan Kewilayahan RI</sub></td>
-      <td><a href="https://www.jovanlatuconsina.com">www.jovanlatuconsina.com</a><br /><sub><code>NDA (Private)</code></sub></td>
+      <td><a href="https://www.jovanlatuconsina.com">www.jovanlatuconsina.com</a><br /><code>NDA (Private)</code></td>
       <td>Political &amp; electoral command center featuring GIS mapping, sentiment &amp; news scraping, automated WhatsApp broadcasting, and real-time constituent analytics.</td>
       <td><code>Laravel (Octane/FrankenPHP)</code> <code>Node.js</code> <code>Redis</code> <code>Python</code> <code>WhatsApp HTTP API</code> <code>Prometheus</code> <code>Grafana</code> <code>Docker</code> <code>Caddy</code></td>
     </tr>
@@ -78,7 +70,7 @@
       <td align="center"><strong>2</strong></td>
       <td><strong>DPD Partai Gerindra DIY</strong><br /><code>Software Engineering</code> <code>System Architect</code></td>
       <td>H. Danang Wicaksana Sulistya, S.T.<br /><sub>────────────────────</sub><br /><sub>Anggota Komisi V DPR RI (Ketua Kelompok Fraksi Partai Gerindra) &amp; Anggota MPR RI</sub></td>
-      <td><a href="https://www.gerindradiy.com">www.gerindradiy.com</a><br /><sub><code>NDA (Private)</code></sub></td>
+      <td><a href="https://www.gerindradiy.com">www.gerindradiy.com</a><br /><code>NDA (Private)</code></td>
       <td>Regional political &amp; constituent management platform with RBAC, mass-data verification, event &amp; region tracking, and integrated WhatsApp gateway.</td>
       <td><code>Laravel</code> <code>React</code> <code>TypeScript</code> <code>Vite</code> <code>Tailwind</code> <code>Docker</code> <code>Nginx</code></td>
     </tr>

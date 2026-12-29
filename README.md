@@ -44,7 +44,7 @@
     <tr>
       <td align="center"><strong>1</strong></td>
       <td><strong>Jovan Latuconsina (AJL Command Center)</strong><br /><code>NDA (Private)</code><br /><sub><a href="https://www.jovanlatuconsina.com">↗ www.jovanlatuconsina.com</a></sub></td>
-      <td>Dr. Agust Jovan Latuconsina, M.Si.(Han)<br /><sub><strong>____________________________</strong></sub><br /><sub>Staf Khusus Menteri Koordinator Bidang Infrastruktur &amp; Pembangunan Kewilayahan RI</sub></td>
+      <td>Dr. Agust Jovan Latuconsina, M.Si. (Han)<br /><sub><strong>____________________________</strong></sub><br /><sub>Staf Khusus Menteri Koordinator Bidang Infrastruktur &amp; Pembangunan Kewilayahan RI</sub></td>
       <td>Political &amp; electoral command center featuring GIS mapping, sentiment &amp; news scraping, automated WhatsApp broadcasting, and real-time constituent analytics.</td>
       <td><code>Laravel (Octane/FrankenPHP)</code> <code>Node.js</code> <code>PostgreSQL</code> <code>Redis</code> <code>Python</code> <code>WhatsApp HTTP API</code> <code>Prometheus</code> <code>Grafana</code> <code>Grafana Loki</code> <code>Docker</code> <code>Caddy</code> <code>Cloudflare</code> <code>GitHub Actions</code></td>
     </tr>

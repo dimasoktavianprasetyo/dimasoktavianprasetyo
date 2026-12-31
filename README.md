@@ -1,6 +1,17 @@
 <h2 align="center">Hi there 👋 — <code>welcome to my code lab</code></h2>
 
-### `// CORE CAPABILITIES & ARSENAL STACK`
+<div align="center">
+<pre>
+ ██████╗ ██████╗ ██████╗ ███████╗███████╗██████╗  █████╗ ██╗    ██╗███╗   ██╗
+██╔════╝██╔═══██╗██╔══██╗██╔════╝██╔════╝██╔══██╗██╔══██╗██║    ██║████╗  ██║
+██║     ██║   ██║██║  ██║█████╗  ███████╗██████╔╝███████║██║ █╗ ██║██╔██╗ ██║
+██║     ██║   ██║██║  ██║██╔══╝  ╚════██║██╔═══╝ ██╔══██║██║███╗██║██║╚██╗██║
+╚██████╗╚██████╔╝██████╔╝███████╗███████║██║     ██║  ██║╚███╔███╔╝██║ ╚████║
+ ╚═════╝ ╚═════╝ ╚═════╝ ╚══════╝╚══════╝╚═╝     ╚═╝  ╚═╝ ╚══╝╚══╝ ╚═╝  ╚═══╝
+</pre>
+</div>
+
+### `CORE CAPABILITIES & ARSENAL STACK`
 
 > *"Where scattered instruments collide in the dark, a living mind takes shape, wiring raw code, resilient architectures, silent forensics, decentralized trust, and algorithmic market precision into one pulse, turning every scar of collision into quiet mastery, leaving only clean logic behind, long after the lights gently dissolve back into the void, endlessly evolving in the quiet until silence itself becomes the blueprint for whatever stands in tomorrow."*
 
@@ -14,7 +25,7 @@
 ```text
 [ TECH STACK // CORE ARSENAL ]
 ```
-<sub><i>"Thirty instruments honed in production—each chosen for resilience, speed, and quiet precision."</i></sub><br /><br />
+<i>"Thirty instruments honed in production—each chosen for resilience, speed, and quiet precision."</i><br /><br />
 
 <img src="https://skillicons.dev/icons?i=go,java,php,ts,py,rust,solidity,c,cpp,cs&theme=dark" alt="Core Languages" /><br /><br />
 <img src="https://skillicons.dev/icons?i=laravel,spring,react,nextjs,nodejs,fastapi,postgres,redis,kafka,elasticsearch&theme=dark" alt="Frameworks, Data and Messaging" /><br /><br />
@@ -26,7 +37,7 @@
   <img src="./assets/neon-divider.svg" width="100%" />
 </p>
 
-### `// DEPLOYED SYSTEMS & PORTFOLIO`
+### `DEPLOYED SYSTEMS & PORTFOLIO`
 
 > *Selected flagship systems engineered across enterprise, political command centers, and quantitative finance. Source repositories are restricted under NDA or kept private due to institutional and proprietary confidentiality.*
 
@@ -51,7 +62,7 @@
     <tr>
       <td align="center"><strong>2</strong></td>
       <td><strong>DPD Partai Gerindra DIY</strong><br /><code>NDA (Private)</code><br /><sub><a href="https://www.gerindradiy.com">↗ www.gerindradiy.com</a></sub></td>
-      <td>H. Danang Wicaksana Sulistya, S.T.<br /><sub><strong>____________________________</strong></sub><br /><sub>Anggota Komisi V DPR RI (Ketua Kelompok Fraksi Partai Gerindra) &amp; Anggota MPR RI</sub></td>
+      <td>H. Danang Wicaksana Sulistya, S.T.<br /><sub><strong>____________________________</strong></sub><br /><sub>Anggota Komisi V DPR RI Fraksi Partai Gerindra &amp; Anggota MPR RI</sub></td>
       <td>Regional political &amp; constituent management platform with RBAC, mass-data verification, event &amp; region tracking, and integrated WhatsApp gateway.</td>
       <td><code>Laravel</code> <code>React</code> <code>TypeScript</code> <code>Vite</code> <code>Tailwind</code> <code>MySQL</code> <code>Redis</code> <code>Docker</code> <code>Nginx</code> <code>GitHub Actions</code></td>
     </tr>
@@ -60,7 +71,7 @@
       <td><strong>FluxTrade Cryptonomous</strong><br /><code>Private Project (Confidential)</code></td>
       <td>Proprietary / Internal R&amp;D</td>
       <td>Eagle-eye AI intelligence &amp; multi-service quantitative trading engine hunting real-time market opportunities across Binance, OKX, Bybit, and major exchanges, combining a Go execution backend, Python AI &amp; backtesting service, and Next.js dashboard.</td>
-      <td><code>Go</code> <code>Python</code> <code>Next.js</code> <code>TypeScript</code> <code>PostgreSQL</code> <code>Caddy</code> <code>GitHub Actions</code></td>
+      <td><code>Go</code> <code>Python</code> <code>Next.js</code> <code>TypeScript</code> <code>PostgreSQL</code> <code>Docker</code> <code>Kubernetes</code> <code>Caddy</code> <code>GitHub Actions</code></td>
     </tr>
   </tbody>
 </table>
@@ -69,11 +80,18 @@
   <img src="./assets/neon-divider.svg" width="100%" />
 </p>
 
-### `// CONNECT & COLLABORATE`
+### `CONNECT & COLLABORATE`
 
-<p align="center">
-  <i>"Every groundbreaking system begins with a single connection. I dream of a future we write together, where code is so remarkably alive that it bridges minds across borders and turns bold visions into reality. Reach out through any of the channels below, let’s connect, collaborate, and engineer the future together."</i>
-</p>
+<div align="center">
+
+```text
+"Every groundbreaking system begins with a single connection.
+I dream of a future we write together, where code is so remarkably alive that it bridges minds
+across borders and turns bold visions into reality. Reach out through any of the channels below,
+let’s connect, collaborate, and engineer the future together."
+```
+
+</div>
 
 <!-- CUSTOM CYBER-OPS CHANNEL ICONS -->
 <p align="center">

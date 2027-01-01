@@ -1,14 +1,7 @@
 <h2 align="center">Hi there 👋 — <code>welcome to my code lab</code></h2>
 
 <div align="center">
-<pre>
- ██████╗ ██████╗ ██████╗ ███████╗███████╗██████╗  █████╗ ██╗    ██╗███╗   ██╗
-██╔════╝██╔═══██╗██╔══██╗██╔════╝██╔════╝██╔══██╗██╔══██╗██║    ██║████╗  ██║
-██║     ██║   ██║██║  ██║█████╗  ███████╗██████╔╝███████║██║ █╗ ██║██╔██╗ ██║
-██║     ██║   ██║██║  ██║██╔══╝  ╚════██║██╔═══╝ ██╔══██║██║███╗██║██║╚██╗██║
-╚██████╗╚██████╔╝██████╔╝███████╗███████║██║     ██║  ██║╚███╔███╔╝██║ ╚████║
- ╚═════╝ ╚═════╝ ╚═════╝ ╚══════╝╚══════╝╚═╝     ╚═╝  ╚═╝ ╚══╝╚══╝ ╚═╝  ╚═══╝
-</pre>
+  <img src="./assets/codespawn.svg" alt="CODESPAWN" width="100%" />
 </div>
 
 ### `CORE CAPABILITIES & ARSENAL STACK`
@@ -64,7 +57,7 @@
       <td><strong>DPD Partai Gerindra DIY</strong><br /><code>NDA (Private)</code><br /><sub><a href="https://www.gerindradiy.com">↗ www.gerindradiy.com</a></sub></td>
       <td>H. Danang Wicaksana Sulistya, S.T.<br /><sub><strong>____________________________</strong></sub><br /><sub>Anggota Komisi V DPR RI Fraksi Partai Gerindra &amp; Anggota MPR RI</sub></td>
       <td>Regional political &amp; constituent management platform with RBAC, mass-data verification, event &amp; region tracking, and integrated WhatsApp gateway.</td>
-      <td><code>Laravel</code> <code>React</code> <code>TypeScript</code> <code>Vite</code> <code>Tailwind</code> <code>MySQL</code> <code>Redis</code> <code>Docker</code> <code>Nginx</code> <code>GitHub Actions</code></td>
+      <td><code>Laravel</code> <code>React</code> <code>TypeScript</code> <code>Vite</code> <code>Tailwind</code> <code>MySQL</code> <code>Redis</code> <code>Docker</code> <code>Nginx</code> <code>Jenkins</code></td>
     </tr>
     <tr>
       <td align="center"><strong>3</strong></td>

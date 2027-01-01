@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 120" width="100%" role="img" aria-label="CODESPAWN">
+  <rect width="760" height="120" rx="8" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+  <text x="380" y="30" text-anchor="middle" fill="#E6EDF3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" xml:space="preserve"> ██████╗ ██████╗ ██████╗ ███████╗███████╗██████╗  █████╗ ██╗    ██╗███╗   ██╗</text>
+  <text x="380" y="46" text-anchor="middle" fill="#E6EDF3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" xml:space="preserve">██╔════╝██╔═══██╗██╔══██╗██╔════╝██╔════╝██╔══██╗██╔══██╗██║    ██║████╗  ██║</text>
+  <text x="380" y="62" text-anchor="middle" fill="#E6EDF3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" xml:space="preserve">██║     ██║   ██║██║  ██║█████╗  ███████╗██████╔╝███████║██║ █╗ ██║██╔██╗ ██║</text>
+  <text x="380" y="78" text-anchor="middle" fill="#E6EDF3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" xml:space="preserve">██║     ██║   ██║██║  ██║██╔══╝  ╚════██║██╔═══╝ ██╔══██║██║███╗██║██║╚██╗██║</text>
+  <text x="380" y="94" text-anchor="middle" fill="#E6EDF3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" xml:space="preserve">╚██████╗╚██████╔╝██████╔╝███████╗███████║██║     ██║  ██║╚███╔███╔╝██║ ╚████║</text>
+  <text x="380" y="110" text-anchor="middle" fill="#E6EDF3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" xml:space="preserve"> ╚═════╝ ╚═════╝ ╚═════╝ ╚══════╝╚══════╝╚═╝     ╚═╝  ╚═╝ ╚══╝╚══╝ ╚═╝  ╚═══╝</text>
+</svg>
+

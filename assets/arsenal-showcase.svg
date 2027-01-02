@@ -110,33 +110,33 @@
 }
 .intro-r1{opacity:0;animation:introR1 57s ease-in-out infinite}
 @keyframes introR1{
-  0%,20.61%{opacity:0;filter:blur(5px)}
-  22.02%,23.25%{opacity:1;filter:blur(0px)}
-  24.65%,100%{opacity:0;filter:blur(5px)}
+  0%,20.53%{opacity:0;filter:blur(5px)}
+  22.09%,23.18%{opacity:1;filter:blur(0px)}
+  24.73%,100%{opacity:0;filter:blur(5px)}
 }
 .intro-r2{opacity:0;animation:introR2 57s ease-in-out infinite}
 @keyframes introR2{
-  0%,25.09%{opacity:0;filter:blur(5px)}
-  26.49%,28.60%{opacity:1;filter:blur(0px)}
-  30.00%,100%{opacity:0;filter:blur(5px)}
+  0%,25.01%{opacity:0;filter:blur(5px)}
+  26.56%,28.53%{opacity:1;filter:blur(0px)}
+  30.08%,100%{opacity:0;filter:blur(5px)}
 }
 .intro-r3{opacity:0;animation:introR3 57s ease-in-out infinite}
 @keyframes introR3{
-  0%,30.44%{opacity:0;filter:blur(5px)}
-  31.84%,33.95%{opacity:1;filter:blur(0px)}
-  35.35%,100%{opacity:0;filter:blur(5px)}
+  0%,30.36%{opacity:0;filter:blur(5px)}
+  31.91%,33.88%{opacity:1;filter:blur(0px)}
+  35.43%,100%{opacity:0;filter:blur(5px)}
 }
 .intro-r4{opacity:0;animation:introR4 57s ease-in-out infinite}
 @keyframes introR4{
-  0%,35.79%{opacity:0;filter:blur(5px)}
-  37.19%,39.30%{opacity:1;filter:blur(0px)}
-  40.70%,100%{opacity:0;filter:blur(5px)}
+  0%,35.71%{opacity:0;filter:blur(5px)}
+  37.26%,39.23%{opacity:1;filter:blur(0px)}
+  40.78%,100%{opacity:0;filter:blur(5px)}
 }
 .intro-r5{opacity:0;animation:introR5 57s ease-in-out infinite}
 @keyframes introR5{
-  0%,41.14%{opacity:0;filter:blur(5px)}
-  42.54%,44.65%{opacity:1;filter:blur(0px)}
-  46.05%,100%{opacity:0;filter:blur(5px)}
+  0%,41.06%{opacity:0;filter:blur(5px)}
+  42.61%,44.58%{opacity:1;filter:blur(0px)}
+  46.13%,100%{opacity:0;filter:blur(5px)}
 }
 .intro-q1{opacity:0;animation:introQ1 57s ease-in-out infinite}
 @keyframes introQ1{
@@ -251,11 +251,11 @@
 <g mask="url(#locRevealMask)">
 <text x="0" y="24" text-anchor="middle" dominant-baseline="central" class="geist-sans intro-loc" font-size="28" font-weight="400" fill="#52525b" letter-spacing="-0.4">I'm from Yogyakarta, Indonesia</text>
 </g>
-<text x="0" y="-14" text-anchor="middle" dominant-baseline="central" class="geist-sans intro-r1" font-size="38" font-weight="500" fill="#18181b" letter-spacing="-0.8">I'm a Software Engineer</text>
-<text x="0" y="-14" text-anchor="middle" dominant-baseline="central" class="geist-sans intro-r2" font-size="38" font-weight="500" fill="#18181b" letter-spacing="-0.8">I'm a System Architect</text>
+<text x="0" y="-14" text-anchor="middle" dominant-baseline="central" class="geist-sans intro-r1" font-size="38" font-weight="500" fill="#18181b" letter-spacing="-0.8">I'm a Software Engineer (Back-End)</text>
+<text x="0" y="-14" text-anchor="middle" dominant-baseline="central" class="geist-sans intro-r2" font-size="38" font-weight="500" fill="#18181b" letter-spacing="-0.8">I'm a Systems Architect (Distributed)</text>
 <text x="0" y="-14" text-anchor="middle" dominant-baseline="central" class="geist-sans intro-r3" font-size="38" font-weight="500" fill="#18181b" letter-spacing="-0.8">I'm a Cyber Forensics Specialist</text>
 <text x="0" y="-14" text-anchor="middle" dominant-baseline="central" class="geist-sans intro-r4" font-size="38" font-weight="500" fill="#18181b" letter-spacing="-0.8">I'm a Blockchain Developer</text>
-<text x="0" y="-14" text-anchor="middle" dominant-baseline="central" class="geist-sans intro-r5" font-size="38" font-weight="500" fill="#18181b" letter-spacing="-0.8">I'm a Quant Trading Engineer</text>
+<text x="0" y="-14" text-anchor="middle" dominant-baseline="central" class="geist-sans intro-r5" font-size="38" font-weight="500" fill="#18181b" letter-spacing="-0.8">I'm a Quant Developer (Applied Math)</text>
 <g mask="url(#q1RevealMask)">
 <text x="0" y="-76" text-anchor="middle" dominant-baseline="central" class="geist-sans intro-q1" font-size="27" font-weight="500" fill="#18181b" letter-spacing="-0.4">Late nights, endless errors, and a quiet refusal to quit.</text>
 </g>
